@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bibredam56.github.io/pc-portal-9you-com-2/sitemap.xml
